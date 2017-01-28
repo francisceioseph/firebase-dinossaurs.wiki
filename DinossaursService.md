@@ -48,7 +48,7 @@ dinossaursService.findDinossaurByKey(dinossaur_id)
 ```
 
 ##findDinossaursByHeight
-Encontra os dinossauros cuja altura seja igual a uma dada altura.
+Encontra os dinossauros cuja altura seja igual a um dado valor.
 
 ###Exemplo
 ```javascript
