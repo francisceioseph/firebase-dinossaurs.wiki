@@ -2,6 +2,19 @@
 
 Este service encapsula todos os serviços de manipulação de registros de dinossauros no Firebase. Neste service há exemplos que utilizam tanto a Firebase Web SDK quanto o AngularFire.
 
+Ele também depende do firebaseService e da biblioteca do AngularFire, por isso os inserimos na nossa lista de módulos dependentes e os injetamos no service.
+
+```javascript
+angular.module('services.dinossaurs', ['services.firebase', 'firebase'])
+  .factory('dinossaursService', DinossaursService);
+
+DinossaursService.$inject = ['firebaseService', '$firebaseArray'];
+
+function DinossaursService(firebaseService, $firebaseArray) {
+  ...
+}
+```
+
 ##findAllDinossaurs
 Carrega todos os dinossauros presente no nó `dinossauros` do banco de dados utilizando a Firebase Web SDK.
 Ela retorna uma promise que pode ser utilizada para acessar esses dados.
