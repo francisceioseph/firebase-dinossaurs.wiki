@@ -10,7 +10,7 @@ Mesmo com a utilização do AngularFire, precisamos configurar nosso projeto par
 firebase.initializeApp(firebaseConfig);
 ```
 
-Após a configuração inicial do firebase, devemos pegar a referencia para o nó raiz do nosso banco de dados (lembre-se os dados dentro do firebase são organizados como uma grande árvore JSON) e isso é feito aqui:
+Após a configuração inicial do firebase, devemos pegar a referencia para o nó raiz do nosso banco de dados (lembre-se: os dados dentro do firebase são organizados como uma grande árvore JSON) e isso é feito aqui:
 
 ```javascript 
 const rootRef  = firebase.database().ref();
