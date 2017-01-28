@@ -1,4 +1,4 @@
-#DinossaursService
+#Introdução
 
 Este service encapsula todos os serviços de manipulação de registros de dinossauros no Firebase. Neste service há exemplos que utilizam tanto a Firebase Web SDK quanto o AngularFire.
 
